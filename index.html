@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أركان للمقاولات العامة | Arkan General Contracting</title>
+    
+    <!-- Google Fonts: Cairo & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #0F172A;      /* كحلي داكن فخم */
+            --secondary: #1E293B;    /* رمادي فحمي */
+            --accent: #D97706;       /* ذهبي هندسي */
+            --accent-hover: #B45309;
+            --light-bg: #F8FAFC;
+            --white: #FFFFFF;
+            --text-dark: #1E293B;
+            --text-muted: #64748B;
+            --border: #E2E8F0;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body[dir="ltr"] {
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+
+        /* Demo Top Banner */
+        .demo-banner {
+            background: var(--accent);
+            color: var(--white);
+            text-align: center;
+            padding: 6px 15px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        /* Navbar */
+        header {
+            background: rgba(15, 23, 42, 0.96);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 75px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.4rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #E2E8F0;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.3);
+            color: var(--white);
+            padding: 6px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: var(--transition);
+        }
+
+        .lang-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 85vh;
+            background: linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            padding: 80px 0;
+        }
+
+        .hero-content {
+            max-width: 780px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(217, 119, 6, 0.2);
+            border: 1px solid var(--accent);
+            color: #FBBF24;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+            display: block;
+            font-size: clamp(1.5rem, 3vw, 2.2rem);
+            margin-top: 8px;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: #CBD5E1;
+            margin-bottom: 35px;
+            max-width: 650px;
+        }
+
+        .hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(255,255,255,0.4);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--white);
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Stats Bar */
+        .stats-section {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 45px 0;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1.1;
+        }
+
+        .stat-item p {
+            font-size: 1rem;
+            color: #CBD5E1;
+            margin-top: 6px;
+            font-weight: 600;
+        }
+
+        /* Section General */
+        section {
+            padding: 85px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 55px;
+        }
+
+        .section-subtitle {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 14px;
+        }
+
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* About / Mission & Vision */
+        .about-bg {
+            background: var(--light-bg);
+        }
+
+        .mv-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .mv-card {
+            background: var(--white);
+            padding: 38px;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            border-top: 4px solid var(--accent);
+        }
+
+        .mv-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .mv-card h3 i {
+            color: var(--accent);
+        }
+
+        .mv-card p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .profile-banner {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 35px 40px;
+            border-radius: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile-banner h4 {
+            font-size: 1.4rem;
+            margin-bottom: 6px;
+        }
+
+        .profile-banner p {
+            color: #CBD5E1;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 26px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px 26px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(15, 23, 42, 0.08);
+            border-color: var(--accent);
+        }
+
+        .service-num {
+            position: absolute;
+            top: 20px;
+            left: 24px;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: rgba(15, 23, 42, 0.06);
+        }
+
+        body[dir="ltr"] .service-num {
+            left: auto;
+            right: 24px;
+        }
+
+        .service-icon {
+            width: 54px;
+            height: 54px;
+            background: rgba(217, 119, 6, 0.1);
+            color: var(--accent);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Goals & Values */
+        .gv-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 40px;
+        }
+
+        .gv-box {
+            background: var(--white);
+            padding: 35px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+
+        .gv-box h3 {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--light-bg);
+        }
+
+        .gv-list {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .gv-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .gv-badge {
+            min-width: 36px;
+            height: 36px;
+            background: var(--primary);
+            color: var(--accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-top: 3px;
+        }
+
+        .gv-item h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .gv-item p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+        }
+
+        /* Projects Section */
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 22px;
+            border: 1px solid var(--border);
+            background: var(--white);
+            color: var(--text-dark);
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 28px;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+        }
+
+        .project-img {
+            height: 210px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .project-area {
+            position: absolute;
+            bottom: 14px;
+            right: 14px;
+            background: var(--primary);
+            color: var(--accent);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .project-body {
+            padding: 24px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-cat {
+            font-size: 0.82rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .project-body h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .project-tags span {
+            background: var(--light-bg);
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .project-btn {
+            margin-top: auto;
+            background: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: inherit;
+        }
+
+        .project-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* Comprehensive Scopes (Compact Grid) */
+        .scopes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .scope-item {
+            background: var(--light-bg);
+            padding: 22px;
+            border-radius: 10px;
+            border-right: 4px solid var(--accent);
+        }
+
+        body[dir="ltr"] .scope-item {
+            border-right: none;
+            border-left: 4px solid var(--accent);
+        }
+
+        .scope-item h4 {
+            color: var(--primary);
+            margin-bottom: 6px;
+            font-size: 1.05rem;
+        }
+
+        .scope-item p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Partners & Certifications (Generic / Demo) */
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .partner-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            padding: 24px 16px;
+            border-radius: 10px;
+            text-align: center;
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 0.95rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            transition: var(--transition);
+        }
+
+        .partner-box:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .partner-box i {
+            font-size: 1.8rem;
+            color: var(--accent);
+        }
+
+        .certs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .cert-badge {
+            background: var(--light-bg);
+            border: 1px dashed #CBD5E1;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.9rem;
+        }
+
+        .cert-badge i {
+            display: block;
+            font-size: 1.6rem;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 40px;
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+            border: 1px solid var(--border);
+        }
+
+        .contact-info {
+            background: var(--primary);
+            color: var(--white);
+            padding: 45px 35px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.6rem;
+            margin-bottom: 14px;
+        }
+
+        .contact-info > p {
+            color: #CBD5E1;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 24px;
+        }
+
+        .info-item i {
+            width: 42px;
+            height: 42px;
+            background: rgba(217, 119, 6, 0.2);
+            color: var(--accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .info-item h4 {
+            font-size: 0.9rem;
+            color: #94A3B8;
+        }
+
+        .info-item p {
+            font-weight: 700;
+            font-size: 1.05rem;
+            direction: ltr;
+            text-align: right;
+        }
+
+        body[dir="ltr"] .info-item p {
+            text-align: left;
+        }
+
+        .contact-form {
+            padding: 45px 35px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 8px;
+            font-size: 0.92rem;
+            color: var(--primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        /* Footer */
+        footer {
+            background: #090D16;
+            color: #94A3B8;
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 35px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            font-size: 1.15rem;
+            margin-bottom: 18px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul a {
+            color: #94A3B8;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-col ul a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 25px;
+            font-size: 0.9rem;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--white);
+            max-width: 550px;
+            width: 100%;
+            border-radius: 14px;
+            padding: 32px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 18px;
+            left: 20px;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                flex-direction: column;
+                padding: 25px;
+                border-bottom: 2px solid var(--accent);
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .mobile-toggle {
+                display: block;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Demo Notice -->
+    <div class="demo-banner" data-ar="نموذج عرض تفاعلي (Live Demo) لقطاع المقاولات العامة — جميع الأسماء والأرقام لأغراض العرض والتصميم" 
+         data-en="Interactive Live Demo for General Contracting Sector — All names and figures are placeholders for showcase purposes">
+        نموذج عرض تفاعلي (Live Demo) لقطاع المقاولات العامة — جميع الأسماء والأرقام لأغراض العرض والتصميم
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-building-shield"></i></div>
+                <span data-ar="أركان للمقاولات" data-en="ARKAN CONTRACTING">أركان للمقاولات</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="#values" data-ar="الأهداف والقيم" data-en="Goals & Values">الأهداف والقيم</a></li>
+                <li><a href="#projects" data-ar="مشاريعنا" data-en="Projects">مشاريعنا</a></li>
+                <li><a href="#partners" data-ar="شركاؤنا" data-en="Partners">شركاؤنا</a></li>
+                <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
+                <button class="mobile-toggle" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-ar="المقاولات العامة — المملكة العربية السعودية" data-en="General Contracting — Kingdom of Saudi Arabia">
+                    المقاولات العامة — المملكة العربية السعودية
+                </div>
+                <h1>
+                    <div data-ar="نبني المستقبل برؤية هندسية" data-en="Constructing Vision.">نبني المستقبل برؤية هندسية</div>
+                    <span data-ar="وقيمة حقيقية مستدامة" data-en="Real Value.">وقيمة حقيقية مستدامة</span>
+                </h1>
+                <p data-ar="أعمال البنية التحتية المدنية والميكانيكية والكهربائية والتشطيبات مصممة وفقًا لأعلى المعايير الدولية، والبناء بما يتماشى مع طموحات رؤية 2030."
+                   data-en="Civil, mechanical, electrical infrastructure, and finishing works designed to international standards, building in alignment with Vision 2030 ambitions.">
+                    أعمال البنية التحتية المدنية والميكانيكية والكهربائية والتشطيبات مصممة وفقًا لأعلى المعايير الدولية، والبناء بما يتماشى مع طموحات رؤية 2030.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                        <span data-ar="استكشف مشاريعنا" data-en="Explore Projects">استكشف مشاريعنا</span>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <h3 class="counter" data-target="7">0</h3>
+                <p data-ar="الخدمات الهندسية الأساسية" data-en="Core Engineering Services">الخدمات الهندسية الأساسية</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="22">0</h3>
+                <p data-ar="إجمالي المشاريع المنفذة" data-en="Total Completed Projects">إجمالي المشاريع المنفذة</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="14">0</h3>
+                <p data-ar="الشركاء الاستراتيجيون" data-en="Strategic Partners">الشركاء الاستراتيجيون</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="counter" data-target="5">0</h3>
+                <p data-ar="المدن والمناطق المخدومة" data-en="Cities Served">المدن والمناطق المخدومة</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-ar="من نحن" data-en="WHO WE ARE">من نحن</span>
+                <h2 class="section-title" data-ar="الرسالة والرؤية الهندسية" data-en="Our Mission & Vision">الرسالة والرؤية الهندسية</h2>
+                <p class="section-desc" data-ar="نجمع بين الدقة الهندسية والالتزام بالمعايير العالمية لتنفيذ مشاريع إنشائية متكاملة."
+                   data-en="Combining engineering precision with global standards to deliver turnkey construction projects.">
+                    نجمع بين الدقة الهندسية والالتزام بالمعايير العالمية لتنفيذ مشاريع إنشائية متكاملة.
+                </p>
+            </div>
+
+            <div class="mv-grid">
+                <div class="mv-card">
+                    <h3><i class="fa-solid fa-bullseye"></i> <span data-ar="مهمتنا" data-en="Our Mission">مهمتنا</span></h3>
+                    <p data-ar="الحفاظ على أساس متين من الثقة والاحترام المتبادل من خلال علاقات إيجابية مع عملائنا والمهندسين المعماريين ومقاولي الباطن والموردين."
+                       data-en="Maintaining a solid foundation of mutual trust and respect through positive relationships with clients, architects, engineers, and suppliers.">
+                        الحفاظ على أساس متين من الثقة والاحترام المتبادل من خلال علاقات إيجابية مع عملائنا والمهندسين المعماريين ومقاولي الباطن والموردين.
+                    </p>
+                    <p data-ar="تقديم حلول ميدانية مدروسة هندسيًا وعملية ومبتكرة باستخدام المهارات المتخصصة لفريقنا لتلبية وتجاوز توقعات العملاء."
+                       data-en="Delivering engineered, practical, and innovative field solutions using our team's specialized skills to exceed client expectations.">
+                        تقديم حلول ميدانية مدروسة هندسيًا وعملية ومبتكرة باستخدام المهارات المتخصصة لفريقنا لتلبية وتجاوز توقعات العملاء.
+                    </p>
+                </div>
+
+                <div class="mv-card">
+                    <h3><i class="fa-solid fa-eye"></i> <span data-ar="رؤيتنا" data-en="Our Vision">رؤيتنا</span></h3>
+                    <p data-ar="أن نصبح الشركة الرائدة في مجال المقاولات من خلال تنفيذ مشاريع تلبي باستمرار المعايير الدولية وتحقق رضا العملاء الاستثنائي."
+                       data-en="To become the leading contracting firm by executing projects that consistently meet international standards and achieve exceptional client satisfaction.">
+                        أن نصبح الشركة الرائدة في مجال المقاولات من خلال تنفيذ مشاريع تلبي باستمرار المعايير الدولية وتحقق رضا العملاء الاستثنائي.
+                    </p>
+                    <p data-ar="باستخدام مبادئ وتقنيات حديثة، نسعى لأن نكون الخيار الأول محليًا وإقليميًا في التميز والجودة والأداء والموثوقية."
+                       data-en="Utilizing modern principles and technologies, we strive to be the first choice locally and regionally in excellence, quality, and reliability.">
+                        باستخدام مبادئ وتقنيات حديثة، نسعى لأن نكون الخيار الأول محليًا وإقليميًا في التميز والجودة والأداء والموثوقية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="profile-banner">
+                <div>
+                    <h4 data-ar="الملف التعريفي للشركة 2026 (Company Profile)" data-en="Company Profile 2026">الملف التعريفي للشركة 2026 (Company Profile)</h4>
+                    <p data-ar="اكتشف قدراتنا الهندسية، معداتنا، وسجل أعمالنا الكامل في ملف واحد." data-en="Discover our engineering capabilities, equipment, and full track record in one document.">
+                        اكتشف قدراتنا الهندسية، معداتنا، وسجل أعمالنا الكامل في ملف واحد.
+                    </p>
+                </div>
+                <button class="btn btn-primary" onclick="alert('هذا زر تجريبي لتحميل ملف PDF الخاص بالشركة عند الإطلاق الفعلي.')">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span data-ar="تنزيل الملف التعريفي PDF" data-en="Download Profile PDF">تنزيل الملف التعريفي PDF</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-ar="ماذا نقدم" data-en="WHAT WE DO">ماذا نقدم</span>
+                <h2 class="section-title" data-ar="خدماتنا الهندسية المتكاملة" data-en="Our Integrated Services">خدماتنا الهندسية المتكاملة</h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-num">01</span>
+                    <div class="service-icon"><i class="fa-solid fa-trowel-bricks"></i></div>
+                    <h3 data-ar="أعمال الإنشاءات" data-en="Construction Works">أعمال الإنشاءات</h3>
+                    <p data-ar="فرق ذات خبرة تُنجز المشاريع في الوقت المحدد وضمن الميزانية، مع التركيز على السلامة والجودة والابتكار من التأسيس حتى التسليم."
+                       data-en="Experienced teams delivering projects on time and within budget, focusing on safety, quality, and innovation from foundation to handover.">
+                        فرق ذات خبرة تُنجز المشاريع في الوقت المحدد وضمن الميزانية، مع التركيز على السلامة والجودة والابتكار من التأسيس حتى التسليم.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-num">02</span>
+                    <div class="service-icon"><i class="fa-solid fa-paint-roller"></i></div>
+                    <h3 data-ar="أعمال التشطيبات الداخلية" data-en="Interior Finishing">أعمال التشطيبات الداخلية</h3>
+                    <p data-ar="ديكورات داخلية وخارجية، وتركيب فتحات الإضاءة العلوية، وألواح التكسية والأعمال الزجاجية، وفق أحدث المعايير الجمالية."
+                       data-en="Interior and exterior decorations, skylights, cladding panels, and glazing works tailored to modern aesthetic standards.">
+                        ديكورات داخلية وخارجية، وتركيب فتحات الإضاءة العلوية، وألواح التكسية والأعمال الزجاجية، وفق أحدث المعايير الجمالية.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-num">03</span>
+                    <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h3 data-ar="الرسومات المعمارية والإنشائية" data-en="Architectural & Structural Drawings">الرسومات المعمارية والإنشائية</h3>
+                    <p data-ar="إعداد وتنفيذ كامل للرسومات الهندسية والمخططات التنفيذية (Shop Drawings) لترجمة الفكرة التصميمية إلى وثائق قابلة للتنفيذ."
+                       data-en="Complete execution of architectural and structural shop drawings to translate design concepts into actionable documents.">
+                        إعداد وتنفيذ كامل للرسومات الهندسية والمخططات التنفيذية (Shop Drawings) لترجمة الفكرة التصميمية إلى وثائق قابلة للتنفيذ.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-num">04</span>
+                    <div class="service-icon"><i class="fa-solid fa-road-bridge"></i></div>
+                    <h3 data-ar="إنشاءات البنية التحتية" data-en="Infrastructure Construction">إنشاءات البنية التحتية</h3>
+                    <p data-ar="أعمال بنية تحتية متخصصة في شبكات المياه والصرف الصحي والطرق، باستخدام أحدث التقنيات لتنفيذ مستدام وآمن."
+                       data-en="Specialized infrastructure works in water and sewage networks using cutting-edge technologies for sustainable execution.">
+                        أعمال بنية تحتية متخصصة في شبكات المياه والصرف الصحي والطرق، باستخدام أحدث التقنيات لتنفيذ مستدام وآمن.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-num">05</span>
+                    <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3 data-ar="الأعمال الكهربائية" data-en="Electrical Works">الأعمال الكهربائية</h3>
+                    <p data-ar="محطات التوليد، وشبكات الخدمة العامة، والمحولات، والإنارة، وأنظمة التيار الخفيف والتحكم الذكي."
+                       data-en="Power stations, utility networks, transformers, lighting, low-current systems, and smart control infrastructure.">
+                        محطات التوليد، وشبكات الخدمة العامة، والمحولات، والإنارة، وأنظمة التيار الخفيف والتحكم الذكي.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-num">06</span>
+                    <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3 data-ar="الأعمال الميكانيكية (HVAC)" data-en="Mechanical Works">الأعمال الميكانيكية (HVAC)</h3>
+                    <p data-ar="تركيبات التكييف المركزي، وخطوط الأنابيب، وأنظمة مكافحة الحريق، وشبكات الخدمة للمنشآت التجارية والسكنية."
+                       data-en="Central HVAC installations, piping, firefighting systems, and utility networks for commercial and residential facilities.">
+                        تركيبات التكييف المركزي، وخطوط الأنابيب، وأنظمة مكافحة الحريق، وشبكات الخدمة للمنشآت التجارية والسكنية.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-num">07</span>
+                    <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3 data-ar="التشغيل والصيانة" data-en="Operation & Maintenance">التشغيل والصيانة</h3>
+                    <p data-ar="برامج صيانة وقائية وتشغيلية متكاملة للمباني والمرافق بأفضل الخامات لضمان الاستدامة طويلة الأمد."
+                       data-en="Integrated preventive and operational maintenance programs for buildings and facilities ensuring long-term sustainability.">
+                        برامج صيانة وقائية وتشغيلية متكاملة للمباني والمرافق بأفضل الخامات لضمان الاستدامة طويلة الأمد.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals & Values -->
+    <section id="values" class="about-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-ar="كيف نعمل" data-en="HOW WE WORK">كيف نعمل</span>
+                <h2 class="section-title" data-ar="الأهداف والقيم المؤسسية" data-en="Goals & Corporate Values">الأهداف والقيم المؤسسية</h2>
+            </div>
+
+            <div class="gv-wrapper">
+                <div class="gv-box">
+                    <h3 data-ar="أهدافنا الاستراتيجية" data-en="Our Strategic Goals">أهدافنا الاستراتيجية</h3>
+                    <div class="gv-list">
+                        <div class="gv-item">
+                            <div class="gv-badge">01</div>
+                            <div>
+                                <h4 data-ar="عملاؤنا أولاً" data-en="Our Clients">عملاؤنا أولاً</h4>
+                                <p data-ar="تجاوز التوقعات من خلال حلول ميدانية هندسية وعملية ومبتكرة." data-en="Exceeding expectations through practical and innovative engineering solutions.">تجاوز التوقعات من خلال حلول ميدانية هندسية وعملية ومبتكرة.</p>
+                            </div>
+                        </div>
+                        <div class="gv-item">
+                            <div class="gv-badge">02</div>
+                            <div>
+                                <h4 data-ar="التطوير المستمر" data-en="Continuous Development">التطوير المستمر</h4>
+                                <p data-ar="تقديم قيمة هندسية عالية وحلول إنشائية حديثة باستمرار." data-en="Delivering superior value and modern construction solutions consistently.">تقديم قيمة هندسية عالية وحلول إنشائية حديثة باستمرار.</p>
+                            </div>
+                        </div>
+                        <div class="gv-item">
+                            <div class="gv-badge">03</div>
+                            <div>
+                                <h4 data-ar="النمو والتوسع" data-en="Growth & Expansion">النمو والتوسع</h4>
+                                <p data-ar="استخدام مبادئ وتقنيات حديثة لتوسيع نطاق أعمالنا في مختلف المناطق." data-en="Applying modern techniques to expand our operational footprint.">استخدام مبادئ وتقنيات حديثة لتوسيع نطاق أعمالنا في مختلف المناطق.</p>
+                            </div>
+                        </div>
+                        <div class="gv-item">
+                            <div class="gv-badge">04</div>
+                            <div>
+                                <h4 data-ar="تأهيل فريقنا" data-en="Our Team">تأهيل فريقنا</h4>
+                                <p data-ar="الاستثمار في معرفة وقدرات كوادر هندسية متخصصة ذات خبرة وحافز." data-en="Investing in the expertise and capabilities of specialized engineering talent.">الاستثمار في معرفة وقدرات كوادر هندسية متخصصة ذات خبرة وحافز.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gv-box">
+                    <h3 data-ar="قيمنا الأساسية" data-en="Our Core Values">قيمنا الأساسية</h3>
+                    <div class="gv-list">
+                        <div class="gv-item">
+                            <div class="gv-badge"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4 data-ar="كن آمنًا (Safety First)" data-en="Be Safe">كن آمنًا (Safety First)</h4>
+                                <p data-ar="السلامة المهنية تحكم كل موقع عمل وكل حرفة وكل يوم." data-en="Occupational safety governs every site, every craft, every day.">السلامة المهنية تحكم كل موقع عمل وكل حرفة وكل يوم.</p>
+                            </div>
+                        </div>
+                        <div class="gv-item">
+                            <div class="gv-badge"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4 data-ar="كن متميزًا (Excellence)" data-en="Be Distinguished">كن متميزًا (Excellence)</h4>
+                                <p data-ar="الالتزام الصارم بالمعايير الدولية وكود البناء السعودي في كل مشروع." data-en="Strict adherence to international standards and building codes in every project.">الالتزام الصارم بالمعايير الدولية وكود البناء السعودي في كل مشروع.</p>
+                            </div>
+                        </div>
+                        <div class="gv-item">
+                            <div class="gv-badge"><i class="fa-solid fa-handshake"></i></div>
+                            <div>
+                                <h4 data-ar="كن صادقًا (Integrity)" data-en="Be Honest">كن صادقًا (Integrity)</h4>
+                                <p data-ar="الشفافية والثقة المتبادلة مع العملاء والاستشاريين والموردين." data-en="Transparency and mutual trust with clients, consultants, and suppliers.">الشفافية والثقة المتبادلة مع العملاء والاستشاريين والموردين.</p>
+                            </div>
+                        </div>
+                        <div class="gv-item">
+                            <div class="gv-badge"><i class="fa-solid fa-users"></i></div>
+                            <div>
+                                <h4 data-ar="كن محترمًا (Respect)" data-en="Be Respectful">كن محترمًا (Respect)</h4>
+                                <p data-ar="بناء شراكات مهنية إيجابية مع جميع أطراف المنظومة الهندسية." data-en="Building positive professional partnerships across the engineering ecosystem.">بناء شراكات مهنية إيجابية مع جميع أطراف المنظومة الهندسية.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section (Generic Placeholder Projects) -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-ar="أعمال بارزة (نماذج عرض)" data-en="FEATURED PORTFOLIO (DEMO)">أعمال بارزة (نماذج عرض)</span>
+                <h2 class="section-title" data-ar="أهم المشاريع الهندسية" data-en="Key Engineering Projects">أهم المشاريع الهندسية</h2>
+                <p class="section-desc" data-ar="نماذج لمشاريع إنشائية وصناعية وبنية تحتية مصممة وفق أعلى المواصفات."
+                   data-en="Sample construction, industrial, and infrastructure projects built to top specifications.">
+                    نماذج لمشاريع إنشائية وصناعية وبنية تحتية مصممة وفق أعلى المواصفات.
+                </p>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" onclick="filterProjects('all', this)" data-ar="جميع المشاريع" data-en="All Projects">جميع المشاريع</button>
+                <button class="filter-btn" onclick="filterProjects('construction', this)" data-ar="الإنشاءات والمباني" data-en="Buildings & Construction">الإنشاءات والمباني</button>
+                <button class="filter-btn" onclick="filterProjects('infrastructure', this)" data-ar="البنية التحتية والصناعة" data-en="Infrastructure & Industrial">البنية التحتية والصناعة</button>
+                <button class="filter-btn" onclick="filterProjects('finishing', this)" data-ar="التشطيبات والواجهات" data-en="Finishing & Facades">التشطيبات والواجهات</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="construction">
+                    <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80')">
+                        <span class="project-area">5,000 م²</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat" data-ar="إنشاءات متكاملة" data-en="Turnkey Construction">إنشاءات متكاملة</span>
+                        <h3 data-ar="مجمع الخدمات الإداري المتكامل" data-en="Integrated Administrative Complex">مجمع الخدمات الإداري المتكامل</h3>
+                        <div class="project-tags">
+                            <span>مبنى الإدارة</span>
+                            <span>مجمع الخدمات</span>
+                            <span>بوابات الأمن</span>
+                        </div>
+                        <button class="project-btn" onclick="openProjectModal('مجمع الخدمات الإداري المتكامل', '5,000 م²', 'تنفيذ كامل للأعمال الخرسانية والمعمارية لمبنى الإدارة الرئيسي ومباني الخدمات والبوابات الأمنية وفق أعلى معايير الجودة.')">
+                            عرض تفاصيل المشروع
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="construction">
+                    <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80')">
+                        <span class="project-area">8,000 م²</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat" data-ar="منشآت صحية وتعليمية" data-en="Healthcare & Educational">منشآت صحية وتعليمية</span>
+                        <h3 data-ar="مجمع الرعاية الطبية التخصصي" data-en="Specialized Medical Care Complex">مجمع الرعاية الطبية التخصصي</h3>
+                        <div class="project-tags">
+                            <span>المبنى الرئيسي</span>
+                            <span>مبنى المرافق</span>
+                            <span>أنظمة كهروميكانيكية</span>
+                        </div>
+                        <button class="project-btn" onclick="openProjectModal('مجمع الرعاية الطبية التخصصي', '8,000 م²', 'إنشاء وتجهيز مبنى المستشفى الرئيسي ومباني المرافق والمداخل الرئيسية مع تطبيق أنظمة العزل الطبي والكهروميكانيك.')">
+                            عرض تفاصيل المشروع
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="construction">
+                    <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80')">
+                        <span class="project-area">12,000 م²</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat" data-ar="تطوير عقاري وتجاري" data-en="Commercial Development">تطوير عقاري وتجاري</span>
+                        <h3 data-ar="برج المعارض والمكاتب التجارية" data-en="Commercial Offices & Showrooms Tower">برج المعارض والمكاتب التجارية</h3>
+                        <div class="project-tags">
+                            <span>طوابق سفلية</span>
+                            <span>معارض تجارية</span>
+                            <span>مكاتب إدارية</span>
+                        </div>
+                        <button class="project-btn" onclick="openProjectModal('برج المعارض والمكاتب التجارية', '12,000 م²', 'تنفيذ الهيكل الإنشائي والتشطيبات لبرج مكاتب ومعارض يشمل طابقين سفليين للمواقف وواجهات زجاجية حديثة.')">
+                            عرض تفاصيل المشروع
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="infrastructure">
+                    <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80')">
+                        <span class="project-area">1,700 م²</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat" data-ar="بنية تحتية ومياه" data-en="Water Infrastructure">بنية تحتية ومياه</span>
+                        <h3 data-ar="محطة المعالجة والخزان العلوي" data-en="Water Treatment & Elevated Tank">محطة المعالجة والخزان العلوي</h3>
+                        <div class="project-tags">
+                            <span>خرسانة مسلحة</span>
+                            <span>عزل كيميائي</span>
+                            <span>محطات رفع</span>
+                        </div>
+                        <button class="project-btn" onclick="openProjectModal('محطة المعالجة والخزان العلوي', '1,700 م²', 'توريد وتنفيذ أعمال الخرسانة المسلحة للقواعد والجدران وأنظمة العزل المتخصصة لمحطات معالجة المياه والخزانات العلوية.')">
+                            عرض تفاصيل المشروع
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="infrastructure">
+                    <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80')">
+                        <span class="project-area">≈ 1,000 طن</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat" data-ar="منشآت صناعية" data-en="Industrial Structures">منشآت صناعية</span>
+                        <h3 data-ar="مشروع الهياكل الفولاذية الصناعية" data-en="Industrial Steel Structure Project">مشروع الهياكل الفولاذية الصناعية</h3>
+                        <div class="project-tags">
+                            <span>هياكل فولاذية</span>
+                            <span>دعم التصنيع</span>
+                            <span>مستودعات لوجستية</span>
+                        </div>
+                        <button class="project-btn" onclick="openProjectModal('مشروع الهياكل الفولاذية الصناعية', '1,000 طن فولاذ', 'تصنيع وتركيب الهياكل الفولاذية الثقيلة للمصانع والمستودعات الصناعية وفق المعايير الهندسية المعتمدة.')">
+                            عرض تفاصيل المشروع
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="finishing">
+                    <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80')">
+                        <span class="project-area">منتجع سكني</span>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-cat" data-ar="فلل ومنتجعات" data-en="Villas & Resorts">فلل ومنتجعات</span>
+                        <h3 data-ar="تشطيبات الفيلات والمنتجعات السكنية" data-en="Residential Villas & Resort Finishing">تشطيبات الفيلات والمنتجعات السكنية</h3>
+                        <div class="project-tags">
+                            <span>واجهات حجر</span>
+                            <span>ديكور داخلي</span>
+                            <span>تصميم إضاءة</span>
+                        </div>
+                        <button class="project-btn" onclick="openProjectModal('تشطيبات الفيلات والمنتجعات السكنية', 'مشاريع سكنية متنوعة', 'تصميم وإشراف وتنفيذ كامل لأعمال التشطيبات الداخلية والخارجية والواجهات الحجرية والرخام لعدد من الفيلات والمنتجعات.')">
+                            عرض تفاصيل المشروع
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comprehensive Scopes -->
+            <div class="scopes-grid">
+                <div class="scope-item">
+                    <h4>أعمال الواجهات والألمنيوم</h4>
+                    <p>توريد وتركيب الحجر والبورسلان وقطاعات الألمنيوم وفتحات الإضاءة العلوية.</p>
+                </div>
+                <div class="scope-item">
+                    <h4>العزل والحماية المتقدمة</h4>
+                    <p>عزل بالممبرين والمواد الأسمنتية والحقن والـ PVC للأساسات والأسطح.</p>
+                </div>
+                <div class="scope-item">
+                    <h4>أنظمة مكافحة الحريق</h4>
+                    <p>تركيب شبكات ومضخات الإطفاء والإنذار مع الاعتماد والتسليم للدفاع المدني.</p>
+                </div>
+                <div class="scope-item">
+                    <h4>الكهرباء والتيار الخفيف</h4>
+                    <p>التمديدات الرئيسية واللوحات الكهربائية وأنظمة المراقبة والاتصالات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners & Certifications (Generic) -->
+    <section id="partners" class="about-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-ar="موثوق من قبل" data-en="TRUSTED BY">موثوق من قبل</span>
+                <h2 class="section-title" data-ar="قطاعات الشركاء والاعتمادات" data-en="Partner Sectors & Accreditations">قطاعات الشركاء والاعتمادات</h2>
+                <p class="section-desc" data-ar="نفخر بالتعاون مع كبرى الجهات والمطورين العقاريين والقطاعات الصناعية."
+                   data-en="Proud to collaborate with leading real estate developers and industrial sectors.">
+                    نفخر بالتعاون مع كبرى الجهات والمطورين العقاريين والقطاعات الصناعية.
+                </p>
+            </div>
+
+            <div class="partners-grid">
+                <div class="partner-box"><i class="fa-solid fa-city"></i><span>مجموعة التطوير العقاري</span></div>
+                <div class="partner-box"><i class="fa-solid fa-industry"></i><span>الأفق للاستثمار الصناعي</span></div>
+                <div class="partner-box"><i class="fa-solid fa-water"></i><span>شركة المرافق والطاقة</span></div>
+                <div class="partner-box"><i class="fa-solid fa-building"></i><span>رواد البناء الحديث</span></div>
+                <div class="partner-box"><i class="fa-solid fa-compass"></i><span>الدار للاستشارات الهندسية</span></div>
+                <div class="partner-box"><i class="fa-solid fa-truck-fast"></i><span>المتحدة للإمداد والمقاولات</span></div>
+            </div>
+
+            <div class="certs-grid">
+                <div class="cert-badge"><i class="fa-solid fa-certificate"></i>ISO 9001 الجودة</div>
+                <div class="cert-badge"><i class="fa-solid fa-shield-check"></i>ISO 45001 السلامة</div>
+                <div class="cert-badge"><i class="fa-solid fa-leaf"></i>ISO 14001 البيئة</div>
+                <div class="cert-badge"><i class="fa-solid fa-file-contract"></i>تصنيف المقاولين</div>
+                <div class="cert-badge"><i class="fa-solid fa-fire-extinguisher"></i>اعتماد الدفاع المدني</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-ar="لنبنِ معًا" data-en="LET'S BUILD TOGETHER">لنبنِ معًا</span>
+                <h2 class="section-title" data-ar="تواصل مع فريقنا الهندسي" data-en="Contact Our Engineering Team">تواصل مع فريقنا الهندسي</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-ar="المستقبل العظيم يبدأ برؤية قوية" data-en="Great Futures Start With Strong Vision">المستقبل العظيم يبدأ برؤية قوية</h3>
+                    <p data-ar="هل لديك مشروع إنشائي أو استفسار هندسي؟ فريقنا جاهز لدراسة مخططاتك وتقديم عرض فني ومالي متكامل."
+                       data-en="Have a construction project or inquiry? Our team is ready to review your plans and provide a full proposal.">
+                        هل لديك مشروع إنشائي أو استفسار هندسي؟ فريقنا جاهز لدراسة مخططاتك وتقديم عرض فني ومالي متكامل.
+                    </p>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4 data-ar="البريد الإلكتروني (تجريبي)" data-en="Email (Demo)">البريد الإلكتروني (تجريبي)</h4>
+                            <p>info@arkan-demo.sa</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4 data-ar="الإدارة التجارية والمبيعات" data-en="Commercial & Sales">الإدارة التجارية والمبيعات</h4>
+                            <p>+966 50 000 0000</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4 data-ar="المقر الرئيسي" data-en="Headquarters">المقر الرئيسي</h4>
+                            <p style="direction: inherit; text-align: inherit;">الرياض — المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form onsubmit="handleFormSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label>
+                                <input type="text" class="form-control" required placeholder="أدخل اسمك الكامل">
+                            </div>
+                            <div class="form-group">
+                                <label data-ar="رقم الهاتف *" data-en="Phone Number *">رقم الهاتف *</label>
+                                <input type="tel" class="form-control" required placeholder="05XXXXXXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-ar="البريد الإلكتروني *" data-en="Email Address *">البريد الإلكتروني *</label>
+                                <input type="email" class="form-control" required placeholder="name@company.com">
+                            </div>
+                            <div class="form-group">
+                                <label data-ar="نوع المشروع / الرسالة *" data-en="Project Type *">نوع المشروع / الرسالة *</label>
+                                <select class="form-control" required>
+                                    <option value="">اختر نوع الخدمة</option>
+                                    <option>أعمال إنشاءات ومباني</option>
+                                    <option>بنية تحتية وشبكات</option>
+                                    <option>تشطيبات داخلية وواجهات</option>
+                                    <option>أعمال كهروميكانيكية (MEP)</option>
+                                    <option>طلب تسعير مناقصة</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label data-ar="تفاصيل المشروع أو الاستفسار *" data-en="Project Details *">تفاصيل المشروع أو الاستفسار *</label>
+                            <textarea class="form-control" rows="4" required placeholder="اكتب نبذة عن المشروع والمساحة والموقع..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label data-ar="إرفاق المخططات أو ملف المواصفات (اختياري)" data-en="Attach Drawings / Specs (Optional)">إرفاق المخططات أو ملف المواصفات (اختياري)</label>
+                            <input type="file" class="form-control">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span data-ar="إرسال الطلب الآن" data-en="Submit Request">إرسال الطلب الآن</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="margin-bottom: 15px;">
+                        <div class="logo-icon"><i class="fa-solid fa-building-shield"></i></div>
+                        <span>أركان للمقاولات</span>
+                    </a>
+                    <p>بناء مستقبل عظيم يبدأ برؤية هندسية قوية وقيمة حقيقية مستدامة وفق أعلى معايير الجودة والسلامة.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#services">خدماتنا الهندسية</a></li>
+                        <li><a href="#projects">أهم المشاريع</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>الخدمات الأساسية</h4>
+                    <ul>
+                        <li><a href="#services">أعمال الإنشاءات العامة</a></li>
+                        <li><a href="#services">إنشاءات البنية التحتية</a></li>
+                        <li><a href="#services">الأعمال الكهروميكانيكية</a></li>
+                        <li><a href="#services">التشطيبات والواجهات</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>بيانات التواصل (نموذج عرض)</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> الرياض، المملكة العربية السعودية</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@arkan-demo.sa</li>
+                        <li><i class="fa-solid fa-phone"></i> +966 50 000 0000</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 أركان للمقاولات العامة (نموذج عرض تفاعلي — Demo Template). جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeProjectModal()">&times;</button>
+            <span class="section-subtitle" id="modalArea">المساحة</span>
+            <h3 id="modalTitle" style="color: var(--primary); font-size: 1.5rem; margin-bottom: 14px;">عنوان المشروع</h3>
+            <p id="modalDesc" style="color: var(--text-muted); margin-bottom: 24px;">تفاصيل المشروع</p>
+            <button class="btn btn-primary" onclick="closeProjectModal()">إغلاق</button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Animated Counters
+        const counters = document.querySelectorAll('.counter');
+        const speed = 100;
+
+        const startCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText.replace('+', '');
+                    const inc = Math.ceil(target / speed);
+
+                    if (count < target) {
+                        counter.innerText = '+' + (count + inc);
+                        setTimeout(updateCount, 30);
+                    } else {
+                        counter.innerText = '+' + target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        // Trigger counters on load
+        window.addEventListener('DOMContentLoaded', startCounters);
+
+        // Filter Projects
+        function filterProjects(category, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const cards = document.querySelectorAll('.project-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Project Modal
+        function openProjectModal(title, area, desc) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalArea').innerText = area;
+            document.getElementById('modalDesc').innerText = desc;
+            document.getElementById('projectModal').classList.add('open');
+        }
+
+        function closeProjectModal() {
+            document.getElementById('projectModal').classList.remove('open');
+        }
+
+        // Contact Form Demo Submit
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            alert('تم استلام رسالتك بنجاح! (هذا إشعار تفاعلي تجريبي لإظهار عمل النموذج للعميل).');
+            e.target.reset();
+        }
+
+        // Language Switcher (AR / EN)
+        let currentLang = 'ar';
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.body.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+            document.getElementById('langToggle').innerText = currentLang === 'ar' ? 'English' : 'عربي';
+
+            document.querySelectorAll('[data-ar][data-en]').forEach(el => {
+                el.innerText = el.getAttribute(`data-${currentLang}`);
+            });
+        }
+    </script>
+</body>
+</html>
